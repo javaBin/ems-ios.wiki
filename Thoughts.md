@@ -1,0 +1,22 @@
+# Existing functionality
+
+Functionality in the old app
+
+* List sessions
+* Search sessions
+* Flag as interesting
+* View only flagged
+* Filter on a single category
+* Link to video where available
+* Link to feedback where available
+
+# Requirements
+
+Most of the above is needed. Additions:
+
+* Single list - filterable by search, one or more category and flag - in combination
+* Ability to retrieve info from EMS on years, ability to switch year (defaults to current/latest) - allows easier access to older videos etc
+* Sharing - replace the broken ShareKit stuff with iOS social framework
+* Move to using storyboards
+* Pull to refresh
+
