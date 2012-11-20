@@ -23,3 +23,4 @@ Most of the above is needed. Additions:
 # Other notes
 
 * We'll need a Collection+JSON library - started one - [Collection-JSON-Objc](https://github.com/chrissearle/Collection-JSON-ObjC) - needs some work - delegates etc
+* Monitoring and usage - we have both crashlytics and flurry accounts set up - crashlytics seems best on crash info (shows all threads), flurry for analytics.
