@@ -20,6 +20,6 @@ Most of the above is needed. Additions:
 * Move to using storyboards
 * Pull to refresh
 
-Other notes
+# Other notes
 
 * We'll need a Collection+JSON library - started one - [Collection-JSON-Objc](https://github.com/chrissearle/Collection-JSON-ObjC) - needs some work - delegates etc
