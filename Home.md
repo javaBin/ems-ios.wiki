@@ -1,1 +1,1 @@
-Welcome to the ems-ios wiki!
+[Thoughts](Thoughts)
