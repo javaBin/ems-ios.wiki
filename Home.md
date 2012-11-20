@@ -1,1 +1,1 @@
-[Thoughts](Thoughts)
+[Thoughts](https://github.com/chrissearle/ems-ios/wiki/Thoughts)
