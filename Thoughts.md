@@ -19,6 +19,10 @@ Most of the above is needed. Additions:
 * Sharing - replace the broken ShareKit stuff with iOS social framework
 * Move to using storyboards
 * Pull to refresh
+* Remote toggling of functionality - we can't release the night before if a service is unavailable - so we need a method to remote toggle functionality. Prob good enough that it happens with refresh of data? Downloadable plist?
+* Local notifications need more testing - they only half worked this year
+* Remote notifications? Shall we have push on messages that are sent out via the JZ message system? Others? Would need server/infrastructure
+* How to handle JZ version. Aim is that we can support anything in EMS - if EMS starts to be used for javaBin arrangements. Would need a JZ branded version
 
 # Other notes
 
