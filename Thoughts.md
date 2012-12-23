@@ -5,7 +5,9 @@ Functionality in the old app
 * List sessions
 * Search sessions
 * Flag as interesting
+* Flag as not interesting
 * View only flagged
+* View all except not interesting
 * Filter on a single category
 * Link to video where available
 * Link to feedback where available
@@ -15,6 +17,7 @@ Functionality in the old app
 Most of the above is needed. Additions:
 
 * Single list - filterable by search, one or more category and flag - in combination
+* Filter out (or gray out) talks that I definitely is not going to attend. It will make it easier to make a final decision "just in time". 
 * Ability to retrieve info from EMS on years, ability to switch year (defaults to current/latest) - allows easier access to older videos etc
 * Sharing - replace the broken ShareKit stuff with iOS social framework
 * Move to using storyboards
