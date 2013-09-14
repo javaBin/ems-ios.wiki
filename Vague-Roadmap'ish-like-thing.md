@@ -18,4 +18,4 @@ At some point the feedback service will be stable
 
 ## Attachments
 
-We have video attachment support already - data just needs adding to EMS-redux database. Slide decks?
+We have video attachment support already - data just needs adding to EMS-redux database. Slide decks? Would need adding to EMS-redux attachments list first
