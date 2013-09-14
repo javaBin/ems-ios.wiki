@@ -15,3 +15,7 @@ At some point the feedback service will be stable
 ## Remote/push notifications
 
 * Conference announcements etc
+
+## Attachments
+
+We have video attachment support already - data just needs adding to EMS-redux database. Slide decks?
